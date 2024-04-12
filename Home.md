@@ -7,7 +7,9 @@ This wiki serves as documentation, tutorials, and bookkeeping for the different 
 
 ## Editing Information
 [[Editing Level Objects]]
+
 [[Editing Level Enemies]]
+
 [[Editing Stage Geometry and Collision]]
 
 ## How to Contribute
