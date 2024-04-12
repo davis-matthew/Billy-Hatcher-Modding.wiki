@@ -1,5 +1,3 @@
-# Setup Modding Environment
-
 First, clone this repository:
 ```bash
 git clone https://github.com/davis-matthew/Billy-Hatcher-Modding.git
