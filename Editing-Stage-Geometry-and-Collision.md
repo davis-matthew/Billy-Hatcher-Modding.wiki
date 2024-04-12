@@ -33,7 +33,7 @@ Now, make all the desired edits to the stage in blender, and when you're done, e
 
 ![image](https://github.com/davis-matthew/Billy-Hatcher-Modding/assets/45373823/0f19a87e-0c77-4c71-a9d5-09aee69a442d)
 
-For .mc2, override the Block.fbx that exists in your **[file]**_out folder, and then use The Aqua Model Tool to recreate the .lnd (Tools -> Other Sega Games -> .lnd folder to Billy Hatcher .lnd)
+For .lnd, override the Block.fbx that exists in your **[file]**_out folder, and then use The Aqua Model Tool to recreate the .lnd (Tools -> Other Sega Games -> .lnd folder to Billy Hatcher .lnd)
 
 ![image](https://github.com/davis-matthew/Billy-Hatcher-Modding/assets/45373823/c848ba97-e97b-4a51-a070-44e9eea484ff)
 
