@@ -11,6 +11,7 @@ and pick your desired stage file:
 - orange - circus
 - yellow - sand
 - last - palace
+
 .lnd controls the rendering of the stage, .mc2 controls the collision.
 
 This will create a folder **[file]**_out, which will contain the relevant .fbx files for the stage.
