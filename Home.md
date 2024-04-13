@@ -12,5 +12,7 @@ This wiki serves as documentation, tutorials, and bookkeeping for the different 
 
 [[Editing Stage Geometry and Collision]]
 
+[[Extracting-And-Repacking-.prd,-.nrc,-and-.gpl-Archives]]
+
 ## How to Contribute
 [[Helping to Reverse Engineer Set Information]]
